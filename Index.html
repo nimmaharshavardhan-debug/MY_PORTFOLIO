@@ -15,7 +15,7 @@
   <!-- Open Graph -->
   <meta property="og:title" content="Nallacheruvu Reddy Thoufiq | Java Full Stack Developer" />
   <meta property="og:description" content="Aspiring Java Full Stack Developer — B.Tech CSE, MTIET. Building full-stack applications with Java, Python, MySQL, and modern web technologies." />
-  <meta property="og:image" content="assets/images/profile-photo.jpg" />
+<meta property="og:image" content="assets/images/WhatsApp Image 2026-06-24 at 06.25.21.jpeg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nrthoufiq.vercel.app" />
 
@@ -112,7 +112,7 @@
           Java, Python, and modern web technologies. Turning ideas into impactful software.
         </p>
         <div class="hero-actions">
-          <a href="assets/documents/resume.pdf" download class="btn btn-primary">
+<a id="resume-download-pdf" href="assets/documents/resume.pdf" download class="btn btn-primary">
             <i class="fas fa-download"></i> Download Resume
           </a>
           <a href="#contact" class="btn btn-outline">
@@ -137,7 +137,7 @@
       <div class="hero-image-wrapper" data-aos="fade-left">
         <div class="hero-image-ring">
           <div class="hero-image-container">
-            <img src="C:\My Portfolio\WhatsApp Image 2026-06-24 at 06.25.21.jpeg" alt="Nallacheruvu Reddy Thoufiq" class="hero-photo" loading="eager" />
+<img src="assets/images/WhatsApp Image 2026-06-24 at 06.25.21.jpeg" alt="Nallacheruvu Reddy Thoufiq" class="hero-photo" loading="eager" />
           </div>
           <div class="ring ring-1"></div>
           <div class="ring ring-2"></div>
@@ -162,7 +162,7 @@
       <div class="about-grid">
         <div class="about-image-col" data-aos="fade-right">
           <div class="about-img-wrapper">
-            <img src="assets/images/profile-photo.jpg" alt="Nallacheruvu Reddy Thoufiq" loading="lazy" />
+<img src="assets/images/WhatsApp Image 2026-06-24 at 06.25.21.jpeg" alt="Nallacheruvu Reddy Thoufiq" loading="lazy" />
             <div class="about-img-overlay">
               <span>MTIET — CSE 2024-28</span>
             </div>
@@ -649,7 +649,7 @@
             <li><i class="fas fa-check"></i> National & State Level Achievements</li>
             <li><i class="fas fa-check"></i> MySQL, JDBC, Git expertise</li>
           </ul>
-          <a href="C:\My Portfolio\My_5B9_Resume.docx"download class="btn btn-primary btn-lg">
+<a id="resume-download-docx" href="assets/documents/My_5B9_Resume.docx" download class="btn btn-primary btn-lg">
             <i class="fas fa-download"></i> Download Resume PDF
           </a>
           <p class="resume-note">Please add your resume PDF to <code>assets/documents/resume.pdf</code></p>
@@ -802,6 +802,25 @@
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <script src="script.js"></script>
+<script>
+  // Resume fallback: if resume.pdf is missing, keep download working via .docx
+  (function () {
+    const pdfLink = document.getElementById('resume-download-pdf');
+    const docxLink = document.getElementById('resume-download-docx');
+    if (!pdfLink || !docxLink) return;
+
+    fetch(pdfLink.getAttribute('href'), { method: 'HEAD' })
+      .then((res) => {
+        if (res.ok) return;
+        // PDF missing -> hide the PDF button and ensure docx button works
+        pdfLink.remove();
+        docxLink.classList.add('btn-lg');
+      })
+      .catch(() => {
+        pdfLink.remove();
+      });
+  })();
+</script>
+<script src="script.js"></script>
 </body>
 </html>
