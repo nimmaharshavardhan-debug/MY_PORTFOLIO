@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <title>Nallacheruvu Reddy Thoufiq | Java Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Nallacheruvu Reddy Thoufiq — Aspiring Java Full Stack Developer skilled in Java, Python, MySQL, HTML, CSS, JavaScript. B.Tech CSE student at MTIET." />
+  <meta name="keywords" content="Nallacheruvu Reddy Thoufiq, Java Full Stack Developer, B.Tech CSE, MTIET, Portfolio, Python, MySQL, GitHub, Software Developer" />
+  <meta name="author" content="Nallacheruvu Reddy Thoufiq" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nallacheruvu Reddy Thoufiq | Java Full Stack Developer" />
+  <meta property="og:description" content="Aspiring Java Full Stack Developer — B.Tech CSE, MTIET. Building full-stack applications with Java, Python, MySQL, and modern web technologies." />
+  <meta property="og:image" content="assets/images/profile-photo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nrthoufiq.vercel.app" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nallacheruvu Reddy Thoufiq | Java Full Stack Developer" />
+  <meta name="twitter:description" content="Aspiring Java Full Stack Developer — B.Tech CSE student at MTIET." />
+  <meta name="twitter:image" content="assets/images/profile-photo.jpg" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nallacheruvu Reddy Thoufiq",
+    "email": "reddythoufiq30@gmail.com",
+    "telephone": "6302471696",
+    "address": { "@type": "PostalAddress", "addressLocality": "Madanapalle", "addressRegion": "Andhra Pradesh", "addressCountry": "IN" },
+    "url": "https://nrthoufiq.vercel.app",
+    "sameAs": [
+      "https://github.com/nrthoufiq-bit",
+      "https://www.linkedin.com/in/nallacheruvu-reddy-thoufiq",
+      "https://leetcode.com/u/Nallacheruvu_Reddy_Thoufiq/"
+    ],
+    "jobTitle": "Aspiring Java Full Stack Developer",
+    "alumniOf": "Mother Theresa Institute of Engineering and Technology"
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">NRT</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+      <p class="loader-text">Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Particles Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>NRT<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#github" class="nav-link">GitHub</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <div class="hero-text" data-aos="fade-right">
+        <div class="hero-greeting">Hello World! 👋 I'm</div>
+        <h1 class="hero-name">Nallacheruvu<br /><span class="gradient-text">Reddy Thoufiq</span></h1>
+        <div class="hero-title">
+          <span class="static-text">Aspiring </span>
+          <span class="typing-text" id="typing-text"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero-description">
+          B.Tech CSE student at MTIET passionate about building full-stack solutions with
+          Java, Python, and modern web technologies. Turning ideas into impactful software.
+        </p>
+        <div class="hero-actions">
+          <a href="assets/documents/resume.pdf" download class="btn btn-primary">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-envelope"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/nrthoufiq-bit" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/nallacheruvu-reddy-thoufiq" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://leetcode.com/u/Nallacheruvu_Reddy_Thoufiq/" target="_blank" rel="noopener" class="social-icon" aria-label="LeetCode">
+            <i class="fas fa-code"></i>
+          </a>
+          <a href="mailto:reddythoufiq30@gmail.com" class="social-icon" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper" data-aos="fade-left">
+        <div class="hero-image-ring">
+          <div class="hero-image-container">
+            <img src="C:\My Portfolio\WhatsApp Image 2026-06-24 at 06.25.21.jpeg" alt="Nallacheruvu Reddy Thoufiq" class="hero-photo" loading="eager" />
+          </div>
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="floating-badge badge-1"><i class="fab fa-java"></i> Java</div>
+          <div class="floating-badge badge-2"><i class="fab fa-python"></i> Python</div>
+          <div class="floating-badge badge-3"><i class="fas fa-database"></i> MySQL</div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">01. About</span>
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-col" data-aos="fade-right">
+          <div class="about-img-wrapper">
+            <img src="assets/images/profile-photo.jpg" alt="Nallacheruvu Reddy Thoufiq" loading="lazy" />
+            <div class="about-img-overlay">
+              <span>MTIET — CSE 2024-28</span>
+            </div>
+          </div>
+          <div class="about-contact-card glass-card">
+            <div class="contact-item"><i class="fas fa-phone"></i><span>6302471696</span></div>
+            <div class="contact-item"><i class="fas fa-envelope"></i><span>reddythoufiq30@gmail.com</span></div>
+            <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Madanapalle, Andhra Pradesh</span></div>
+          </div>
+        </div>
+        <div class="about-text-col" data-aos="fade-left">
+          <h3 class="about-subtitle">Aspiring Java Full Stack Developer</h3>
+          <p class="about-para">
+            I'm a 3rd-year B.Tech Computer Science Engineering student at Mother Theresa Institute of Engineering
+            and Technology, Palamaner. I have strong foundations in <strong>Java, Python, Data Structures & Algorithms</strong>,
+            and full-stack web development using HTML, CSS, JavaScript with MySQL as a backend database.
+          </p>
+          <p class="about-para">
+            I've built real-world projects including a <strong>Healthcare Chatbot with Medical History Analysis</strong>
+            and a <strong>College Management System</strong>, demonstrating my ability to design and integrate
+            software components across the entire stack.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-card glass-card">
+              <i class="fas fa-bullseye"></i>
+              <div>
+                <h4>Career Objective</h4>
+                <p>Secure a Software Developer Internship or Entry-Level SDE role to contribute to innovative projects and grow in modern software practices.</p>
+              </div>
+            </div>
+            <div class="highlight-card glass-card">
+              <i class="fas fa-heart"></i>
+              <div>
+                <h4>Technical Interests</h4>
+                <p>Full-Stack Development, Backend Engineering with Java, Database Design, DSA, and Open Source contributions.</p>
+              </div>
+            </div>
+            <div class="highlight-card glass-card">
+              <i class="fas fa-rocket"></i>
+              <div>
+                <h4>Professional Goals</h4>
+                <p>Build production-grade applications, master system design, contribute to impactful products, and grow as a versatile software engineer.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">02. Education</span>
+        <h2 class="section-title">Academic Journey</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-badge">2024 – 2028</div>
+            <h3>B.Tech – Computer Science Engineering</h3>
+            <h4>Mother Theresa Institute of Engineering and Technology</h4>
+            <p>Palamaner, Andhra Pradesh (3rd Year)</p>
+            <div class="timeline-tags">
+              <span>Data Structures</span>
+              <span>DBMS</span>
+              <span>Operating Systems</span>
+              <span>Computer Networks</span>
+              <span>OOP</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right" data-aos="fade-left">
+          <div class="timeline-dot">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-badge">2022 – 2024</div>
+            <h3>Intermediate (MPC)</h3>
+            <h4>Sunku Usha Gowthami Memorial Junior College</h4>
+            <div class="percentage-badge">84.8%</div>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot">
+            <i class="fas fa-book"></i>
+          </div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-badge">2022</div>
+            <h3>SSC (10th Grade)</h3>
+            <h4>ZPHS Kandukuru</h4>
+            <div class="percentage-badge">87%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">03. Skills</span>
+        <h2 class="section-title">Technical Arsenal</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-delay="0">
+          <div class="skill-cat-header">
+            <i class="fas fa-globe"></i>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-html5 html-color"></i><span>HTML5</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-css3-alt css-color"></i><span>CSS3</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-js js-color"></i><span>JavaScript</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-delay="100">
+          <div class="skill-cat-header">
+            <i class="fas fa-code"></i>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-java java-color"></i><span>Java</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-python python-color"></i><span>Python</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-copyright c-color"></i><span>C</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-delay="200">
+          <div class="skill-cat-header">
+            <i class="fas fa-database"></i>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-database mysql-color"></i><span>MySQL</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-link jdbc-color"></i><span>JDBC</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-delay="300">
+          <div class="skill-cat-header">
+            <i class="fas fa-tools"></i>
+            <h3>Tools & Concepts</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-git-alt git-color"></i><span>Git</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fab fa-github gh-color"></i><span>GitHub</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-sitemap dsa-color"></i><span>DSA</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><i class="fas fa-object-group oop-color"></i><span>OOP</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">04. Projects</span>
+        <h2 class="section-title">Featured Work</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card glass-card" data-aos="fade-up">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/nrthoufiq-bit" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Healthcare Chatbot with Medical History Analysis</h3>
+          <p class="project-desc">
+            A full-stack healthcare application featuring user authentication, medical history tracking, and a symptom-based health suggestion engine with emergency alert detection.
+          </p>
+          <div class="project-details">
+            <div class="detail-item">
+              <strong><i class="fas fa-star"></i> Features</strong>
+              <ul>
+                <li>Chatbot recommendation system with emergency alert detection</li>
+                <li>Document upload (PDF, DOCX, TXT) with Python-based text extraction</li>
+                <li>BMI calculator and interactive health dashboard</li>
+                <li>Normalised MySQL schema via JDBC</li>
+              </ul>
+            </div>
+            <div class="detail-item">
+              <strong><i class="fas fa-layer-group"></i> Architecture</strong>
+              <p>Multi-tier: HTML/CSS/JS frontend → Java backend (JDBC) → MySQL database, with Python microservice for document parsing.</p>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>Java</span><span>Python</span><span>MySQL</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>JDBC</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card" data-aos="fade-up" data-delay="150">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-university"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/nrthoufiq-bit" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">College Management System</h3>
+          <p class="project-desc">
+            A multi-module college management platform with role-based access for students and admins, covering registration, courses, attendance, marks, and notice board.
+          </p>
+          <div class="project-details">
+            <div class="detail-item">
+              <strong><i class="fas fa-star"></i> Modules</strong>
+              <ul>
+                <li>Student registration / login & admin panel</li>
+                <li>Course management & attendance tracking</li>
+                <li>Marks management & notice board</li>
+                <li>Role-based access control</li>
+              </ul>
+            </div>
+            <div class="detail-item">
+              <strong><i class="fas fa-database"></i> Database</strong>
+              <p>Normalised relational schema with CRUD operations via JDBC. Separate student and admin modules enforcing role-based access control.</p>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>Java</span><span>MySQL</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>JDBC</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">05. Certifications</span>
+        <h2 class="section-title">Credentials</h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card glass-card" data-aos="zoom-in">
+          <div class="cert-icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <div class="cert-badge silver">Silver Elite</div>
+          <h3>Joy of Computing Using Python</h3>
+          <p class="cert-issuer"><i class="fas fa-university"></i> NPTEL — IIT Madras</p>
+          <p class="cert-desc">Achieved Silver Elite status (Top 5 percentile) in this nationally recognised Python programming course on the NPTEL platform.</p>
+          <div class="cert-ribbon">NPTEL Silver Medal</div>
+        </div>
+        <div class="cert-card glass-card" data-aos="zoom-in" data-delay="150">
+          <div class="cert-icon">
+            <i class="fab fa-python"></i>
+          </div>
+          <div class="cert-badge blue">Certified</div>
+          <h3>Python Course Completion</h3>
+          <p class="cert-issuer"><i class="fas fa-building"></i> Infosys Springboard</p>
+          <p class="cert-desc">Completed the comprehensive Python programming curriculum on Infosys Springboard, covering core Python concepts and practical application development.</p>
+          <div class="cert-ribbon">Infosys Springboard</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section id="achievements" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">06. Achievements</span>
+        <h2 class="section-title">Recognition</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card" data-aos="fade-up">
+          <div class="achievement-medal bronze"><i class="fas fa-trophy"></i><span>3rd</span></div>
+          <div class="achievement-info">
+            <h3>National Level Technical Paper Presentation</h3>
+            <p class="achievement-venue"><i class="fas fa-map-marker-alt"></i> Kuppam Engineering College</p>
+            <p class="achievement-level"><span class="level-badge national">National Level</span></p>
+            <p class="achievement-desc">Presented a technical research paper at the national level competition, competing against participants from colleges across India.</p>
+          </div>
+        </div>
+        <div class="achievement-card glass-card" data-aos="fade-up" data-delay="150">
+          <div class="achievement-medal silver"><i class="fas fa-award"></i><span>2nd</span></div>
+          <div class="achievement-info">
+            <h3>State Level Technical Poster Presentation</h3>
+            <p class="achievement-venue"><i class="fas fa-map-marker-alt"></i> MITS Deemed University</p>
+            <p class="achievement-level"><span class="level-badge state">State Level</span></p>
+            <p class="achievement-desc">Won 2nd prize in the state-level technical poster presentation competition, showcasing research findings to an expert panel of judges.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GITHUB DASHBOARD ===== -->
+  <section id="github" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">07. GitHub</span>
+        <h2 class="section-title">GitHub Dashboard</h2>
+      </div>
+      <div class="github-profile-banner glass-card" data-aos="fade-up">
+        <div class="gh-profile-left">
+          <img src="https://avatars.githubusercontent.com/nrthoufiq-bit" alt="GitHub Avatar" class="gh-avatar" id="gh-avatar" loading="lazy" />
+          <div>
+            <h3 id="gh-name">nrthoufiq-bit</h3>
+            <p id="gh-bio">Loading GitHub profile...</p>
+            <a href="https://github.com/nrthoufiq-bit" target="_blank" rel="noopener" class="btn btn-sm">
+              <i class="fab fa-github"></i> View Profile
+            </a>
+          </div>
+        </div>
+        <div class="gh-stats-row">
+          <div class="gh-stat">
+            <span class="gh-stat-val" id="gh-repos">—</span>
+            <span class="gh-stat-label">Repositories</span>
+          </div>
+          <div class="gh-stat">
+            <span class="gh-stat-val" id="gh-followers">—</span>
+            <span class="gh-stat-label">Followers</span>
+          </div>
+          <div class="gh-stat">
+            <span class="gh-stat-val" id="gh-following">—</span>
+            <span class="gh-stat-label">Following</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="github-sub-grid">
+        <div class="gh-langs-card glass-card" data-aos="fade-right">
+          <h4><i class="fas fa-code-branch"></i> Top Languages</h4>
+          <div id="gh-languages" class="lang-list">
+            <div class="lang-item"><span>Java</span><div class="lang-bar"><div class="lang-fill" style="width:60%;background:#b07219"></div></div><span>60%</span></div>
+            <div class="lang-item"><span>Python</span><div class="lang-bar"><div class="lang-fill" style="width:25%;background:#3572A5"></div></div><span>25%</span></div>
+            <div class="lang-item"><span>HTML</span><div class="lang-bar"><div class="lang-fill" style="width:10%;background:#e34c26"></div></div><span>10%</span></div>
+            <div class="lang-item"><span>CSS</span><div class="lang-bar"><div class="lang-fill" style="width:5%;background:#563d7c"></div></div><span>5%</span></div>
+          </div>
+          <p class="lang-note" id="lang-note">Estimated from projects. Live data via GitHub API.</p>
+        </div>
+        <div class="gh-repos-card glass-card" data-aos="fade-left">
+          <h4><i class="fas fa-book"></i> Recent Repositories</h4>
+          <div id="gh-repos-list" class="repos-list">
+            <p class="loading-text"><i class="fas fa-spinner fa-spin"></i> Fetching repositories...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="gh-streak-section" data-aos="fade-up">
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=nrthoufiq-bit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=6c63ff&icon_color=6c63ff&text_color=ffffff"
+          alt="GitHub Stats"
+          class="gh-stats-img"
+          loading="lazy"
+        />
+        <img
+          src="https://github-readme-streak-stats.herokuapp.com?user=nrthoufiq-bit&theme=tokyonight&hide_border=true&background=00000000&ring=6c63ff&fire=6c63ff&currStreakLabel=6c63ff"
+          alt="GitHub Streak"
+          class="gh-stats-img"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CODING PROFILES ===== -->
+  <section id="profiles" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">08. Profiles</span>
+        <h2 class="section-title">Coding Profiles</h2>
+      </div>
+      <div class="profiles-grid">
+        <a href="https://github.com/nrthoufiq-bit" target="_blank" rel="noopener" class="profile-card glass-card" data-aos="fade-up">
+          <div class="profile-icon github-icon"><i class="fab fa-github"></i></div>
+          <h3>GitHub</h3>
+          <p>nrthoufiq-bit</p>
+          <span class="profile-link">View Profile <i class="fas fa-arrow-right"></i></span>
+        </a>
+        <a href="https://www.linkedin.com/in/nallacheruvu-reddy-thoufiq" target="_blank" rel="noopener" class="profile-card glass-card" data-aos="fade-up" data-delay="100">
+          <div class="profile-icon linkedin-icon"><i class="fab fa-linkedin-in"></i></div>
+          <h3>LinkedIn</h3>
+          <p>nallacheruvu-reddy-thoufiq</p>
+          <span class="profile-link">View Profile <i class="fas fa-arrow-right"></i></span>
+        </a>
+        <a href="https://leetcode.com/u/Nallacheruvu_Reddy_Thoufiq/" target="_blank" rel="noopener" class="profile-card glass-card" data-aos="fade-up" data-delay="200">
+          <div class="profile-icon leetcode-icon"><i class="fas fa-code"></i></div>
+          <h3>LeetCode</h3>
+          <p>Nallacheruvu_Reddy_Thoufiq</p>
+          <span class="profile-link">View Profile <i class="fas fa-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section id="resume" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">09. Resume</span>
+        <h2 class="section-title">My Resume</h2>
+      </div>
+      <div class="resume-section glass-card" data-aos="zoom-in">
+        <div class="resume-preview">
+          <div class="resume-mock">
+            <div class="rm-header">
+              <div class="rm-avatar"></div>
+              <div class="rm-header-text">
+                <div class="rm-line rm-name"></div>
+                <div class="rm-line rm-title"></div>
+              </div>
+            </div>
+            <div class="rm-body">
+              <div class="rm-section">
+                <div class="rm-section-title"></div>
+                <div class="rm-line"></div><div class="rm-line rm-short"></div>
+              </div>
+              <div class="rm-section">
+                <div class="rm-section-title"></div>
+                <div class="rm-line"></div><div class="rm-line rm-medium"></div><div class="rm-line rm-short"></div>
+              </div>
+              <div class="rm-section">
+                <div class="rm-section-title"></div>
+                <div class="rm-line rm-medium"></div><div class="rm-line"></div>
+              </div>
+            </div>
+          </div>
+          <div class="resume-overlay">
+            <i class="fas fa-file-pdf"></i>
+            <p>Resume PDF</p>
+          </div>
+        </div>
+        <div class="resume-actions">
+          <h3>Nallacheruvu Reddy Thoufiq</h3>
+          <p>Aspiring Java Full Stack Developer | B.Tech CSE (2024-28)</p>
+          <ul class="resume-highlights">
+            <li><i class="fas fa-check"></i> Java & Python Full Stack Projects</li>
+            <li><i class="fas fa-check"></i> NPTEL Silver Medal – Python</li>
+            <li><i class="fas fa-check"></i> National & State Level Achievements</li>
+            <li><i class="fas fa-check"></i> MySQL, JDBC, Git expertise</li>
+          </ul>
+          <a href="C:\My Portfolio\My_5B9_Resume.docx"download class="btn btn-primary btn-lg">
+            <i class="fas fa-download"></i> Download Resume PDF
+          </a>
+          <p class="resume-note">Please add your resume PDF to <code>assets/documents/resume.pdf</code></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">10. Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Open to Opportunities</h3>
+          <p>I'm actively seeking Software Developer Internships and Entry-Level SWE roles. Feel free to reach out for opportunities, collaborations, or just a chat!</p>
+          <div class="contact-cards">
+            <div class="contact-info-card glass-card">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:reddythoufiq30@gmail.com">reddythoufiq30@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-info-card glass-card">
+              <i class="fas fa-phone"></i>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+916302471696">+91 6302471696</a>
+              </div>
+            </div>
+            <div class="contact-info-card glass-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Location</strong>
+                <span>Madanapalle, Andhra Pradesh, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/nrthoufiq-bit" target="_blank" rel="noopener" class="social-icon">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/nallacheruvu-reddy-thoufiq" target="_blank" rel="noopener" class="social-icon">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://leetcode.com/u/Nallacheruvu_Reddy_Thoufiq/" target="_blank" rel="noopener" class="social-icon">
+              <i class="fas fa-code"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper" data-aos="fade-left">
+          <form id="contact-form" class="contact-form glass-card" novalidate>
+            <div class="form-success" id="form-success">
+              <i class="fas fa-check-circle"></i>
+              <p>Message sent successfully! I'll get back to you soon.</p>
+            </div>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <div class="input-wrapper">
+                <i class="fas fa-user"></i>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+              </div>
+              <span class="form-error" id="name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <div class="input-wrapper">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+              <span class="form-error" id="email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <div class="input-wrapper">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="subject" name="subject" placeholder="e.g. Internship Opportunity" required />
+              </div>
+              <span class="form-error" id="subject-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <div class="input-wrapper textarea-wrapper">
+                <i class="fas fa-comment"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+              </div>
+              <span class="form-error" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span id="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span id="btn-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <p class="form-note">
+              Configure Formspree: replace <code>YOUR_FORMSPREE_ID</code> in script.js with your Form ID from <a href="https://formspree.io" target="_blank">formspree.io</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-bracket">&lt;</span>NRT<span class="logo-bracket">/&gt;</span>
+          </div>
+          <p>Aspiring Java Full Stack Developer building impactful software solutions.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/nrthoufiq-bit" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/nallacheruvu-reddy-thoufiq" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://leetcode.com/u/Nallacheruvu_Reddy_Thoufiq/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+            <a href="mailto:reddythoufiq30@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p><i class="fas fa-envelope"></i> reddythoufiq30@gmail.com</p>
+          <p><i class="fas fa-phone"></i> +91 6302471696</p>
+          <p><i class="fas fa-map-marker-alt"></i> Madanapalle, Andhra Pradesh</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Nallacheruvu Reddy Thoufiq. All rights reserved.</p>
+        <p>Built with <i class="fas fa-heart" style="color:#ef4444"></i> using HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
